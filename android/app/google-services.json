@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "168269972742",
+    "project_id": "fir-istpet",
+    "storage_bucket": "fir-istpet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168269972742:android:171040d413df9debb6ca87",
+        "android_client_info": {
+          "package_name": "com.example.calculadora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBED8DuQnU10s1GJVdfEqCyTeE6X1Xe-Dw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168269972742:android:2dfeba973248eeafb6ca87",
+        "android_client_info": {
+          "package_name": "com.example.proyect_practico"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBED8DuQnU10s1GJVdfEqCyTeE6X1Xe-Dw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
